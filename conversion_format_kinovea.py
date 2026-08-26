@@ -1,8 +1,8 @@
 # ==============================================================================
 # --- CONFIGURATION DES FICHIERS ---
 # ==============================================================================
-FICHIER_KINOVEA_ENTREE = "Points/points_13185.txt"  # Ton fichier Kinovea d'origine
-FICHIER_MULTI_SORTIE = FICHIER_KINOVEA_ENTREE # "points_13185_multi.txt"  # Le fichier final converti
+FICHIER_KINOVEA_ENTREE = "Raw_points/points_13185.txt"  # Ton fichier Kinovea d'origine
+FICHIER_MULTI_SORTIE = "Points/points_13185.txt" # Le fichier final converti
 PRECISION_TEMPS = 3  # Arrondi pour le temps (3 = millisecondes)
 # ==============================================================================
 
